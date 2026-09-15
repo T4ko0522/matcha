@@ -1,0 +1,9 @@
+id = "HM0"
+candidate_trace = "artifacts/phase1-v2/a0/run/responses.jsonl"
+candidate_engine = "hazkey A0"
+model_lock = "config/models/warabi-reranker-v2-max.json"
+score = "pure-model-logit"
+context = false
+candidate_limit = 5
+deadline_ms = 2000
+

@@ -1,0 +1,9 @@
+id = "WM1"
+engine = "warabi-engine"
+engine_revision = "0219bedcfb0792ec1e5ef4a52e544f7340926a5f"
+dictionary_lock = "config/dictionaries/warabi-dictionary-core-ea7b1e20291b.json"
+model_lock = "config/models/warabi-reranker-v2-max.json"
+backend = "cpu"
+context = true
+candidate_limit = 5
+deadline_ms = 2000

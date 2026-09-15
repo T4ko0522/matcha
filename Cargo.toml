@@ -1,0 +1,30 @@
+[package]
+name = "matcha-ime-eval"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Reproducible evaluation tooling for Japanese IME candidates"
+
+[lib]
+name = "matcha_eval"
+
+[[bin]]
+name = "matcha"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"

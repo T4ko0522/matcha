@@ -1,0 +1,7 @@
+{
+  "repository": "Miwa-Keita/zenz-v3.1-small-gguf",
+  "revision": "ddf6e44b2e05ab7ea9a3e31559c5e7948761365c",
+  "filename": "ggml-model-Q5_K_M.gguf",
+  "sha256": "4de930c06bef8c263aa1aa40684af206db4ce1b96375b3b8ed0ea508e0b14f6c",
+  "license": "CC-BY-SA-4.0"
+}

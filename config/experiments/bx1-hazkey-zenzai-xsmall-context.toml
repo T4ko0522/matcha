@@ -1,0 +1,8 @@
+id = "BX1"
+engine = "hazkey"
+zenzai = true
+zenzai_model = "zenz-v3.1-xsmall-q5-k-m"
+use_context = true
+use_learning = false
+candidate_limit = 5
+deadline_ms = 2000

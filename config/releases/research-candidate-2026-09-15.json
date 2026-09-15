@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "candidate_id": "matcha-research-candidate-2026-09-15",
+  "current_release_id": "system-fcitx5-mozc",
+  "rollback_release_id": "system-fcitx5-mozc",
+  "artifacts": [
+    {
+      "id": "mozc-baseline",
+      "path": "artifacts/phase1-v2/m0/evaluation/summary.json",
+      "expected_sha256": "5e486f1d9729fc9a4479b01cfa19a207df1bc678f309849730f120c6922fd47b"
+    },
+    {
+      "id": "azookey-roundtrip",
+      "path": "artifacts/phase2/azookey-roundtrip-r0/rebuild-manifest.json",
+      "expected_sha256": "c14626382f92a9514cf25c0f76bf47509d3f3370553502d1ea513f224727bbc3"
+    },
+    {
+      "id": "mozc-azookey-mapping",
+      "path": "artifacts/phase2/mozc-to-azookey-mapping-v1.json",
+      "expected_sha256": "2fb6a359e2712df145870dcb06d8ba72c4181477e6fb5c4ff4471636438ed0ec"
+    },
+    {
+      "id": "cost-calibration",
+      "path": "artifacts/phase2/cost-calibration-v1/summary.json",
+      "expected_sha256": "dd6aa52906cd14b8625c971565808bd2058dcbaf5dd2e8db5c12d3171fe2ee66"
+    },
+    {
+      "id": "mozc-learning",
+      "path": "artifacts/phase3/mozc-learning-v1/result.json",
+      "expected_sha256": "0107d4d00315193df07ec0cf89aee35a507f6cc459ae0d93c1345a8598a6e288"
+    },
+    {
+      "id": "selective-zenzai",
+      "path": "artifacts/phase4/selective-zenzai-v1.json",
+      "expected_sha256": "9a243f1eae22a733047ce22db82d123e6a45aeec171f537cf90e5dfa881d012c"
+    },
+    {
+      "id": "warabi-lite-trace",
+      "path": "artifacts/phase7/HL1/evaluation/summary.json",
+      "expected_sha256": "9fbccbf4a2fba9f8aac080d1d13929fd91931a0451ed47ced3752b4ffb24b4a2"
+    },
+    {
+      "id": "warabi-lite-combined-latency",
+      "path": "artifacts/phase7/HL1/combined-latency.json",
+      "expected_sha256": "d7a8b1836dffee5dee5b159d70525dd73fb0c27e6bf574ffd902ff38412e80f6"
+    },
+    {
+      "id": "warabi-max-trace",
+      "path": "artifacts/phase7/HM1/evaluation/summary.json",
+      "expected_sha256": "a43eea2f6671b827b5a94f35a9dbd5189a9a681848c0aba2fd19ca2c148a179f"
+    },
+    {
+      "id": "warabi-max-combined-latency",
+      "path": "artifacts/phase7/HM1/combined-latency.json",
+      "expected_sha256": "8766f66118a5c62e4f259acc107d094981c232fc6e6d9ab158eabd615f961073"
+    },
+    {
+      "id": "warabi-engine-max",
+      "path": "artifacts/phase7/WM1/evaluation/summary.json",
+      "expected_sha256": "7e22958022dbcea0dc614e4542a200665388500087d8ab8ae9f4b25c7b94df1b"
+    }
+  ],
+  "gates": [
+    {
+      "id": "mozc-baseline",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "mozc-baseline",
+          "json_pointer": "/failure_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "mozc-baseline",
+          "json_pointer": "/engine_latency_p95_ns",
+          "operator": "less-than-or-equal",
+          "expected": 50000000
+        },
+        {
+          "artifact_id": "mozc-baseline",
+          "json_pointer": "/engine_latency_p99_ns",
+          "operator": "less-than-or-equal",
+          "expected": 100000000
+        }
+      ]
+    },
+    {
+      "id": "standard-dictionary-roundtrip",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "azookey-roundtrip",
+          "json_pointer": "/comparison/changed_file_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "azookey-roundtrip",
+          "json_pointer": "/comparison/added_file_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "azookey-roundtrip",
+          "json_pointer": "/comparison/removed_file_count",
+          "operator": "equals",
+          "expected": 1
+        },
+        {
+          "artifact_id": "azookey-roundtrip",
+          "json_pointer": "/entry_count",
+          "operator": "equals",
+          "expected": 583078
+        }
+      ]
+    },
+    {
+      "id": "cost-calibration",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "cost-calibration",
+          "json_pointer": "/gate/decision",
+          "operator": "equals",
+          "expected": "pass"
+        }
+      ]
+    },
+    {
+      "id": "mapping-accuracy",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "mozc-azookey-mapping",
+          "json_pointer": "/diagnostics/mid/test/accuracy",
+          "operator": "greater-than-or-equal",
+          "expected": 0.99
+        },
+        {
+          "artifact_id": "mozc-azookey-mapping",
+          "json_pointer": "/diagnostics/joint/test/accuracy",
+          "operator": "greater-than-or-equal",
+          "expected": 0.99
+        }
+      ]
+    },
+    {
+      "id": "mapping-coverage-target",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "dictionary-extension-end-to-end",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "learning",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "mozc-learning",
+          "json_pointer": "/gate/decision",
+          "operator": "equals",
+          "expected": "pass"
+        }
+      ]
+    },
+    {
+      "id": "synchronous-ai",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "selective-zenzai",
+          "json_pointer": "/evaluation/gate",
+          "operator": "equals",
+          "expected": "pass"
+        }
+      ]
+    },
+    {
+      "id": "warabi-lite-synchronous-rerank",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/top1_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.5
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/sample_count",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/failure_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/missing_duration_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/missing_engine_duration_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/recall_at_k_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.7
+        },
+        {
+          "artifact_id": "warabi-lite-trace",
+          "json_pointer": "/mrr",
+          "operator": "greater-than-or-equal",
+          "expected": 0.54225
+        },
+        {
+          "artifact_id": "warabi-lite-combined-latency",
+          "json_pointer": "/sample_count",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "artifact_id": "warabi-lite-combined-latency",
+          "json_pointer": "/combined_request_latency_p95_ns",
+          "operator": "less-than-or-equal",
+          "expected": 24964618
+        },
+        {
+          "artifact_id": "warabi-lite-combined-latency",
+          "json_pointer": "/combined_request_latency_p99_ns",
+          "operator": "less-than-or-equal",
+          "expected": 100000000
+        }
+      ]
+    },
+    {
+      "id": "warabi-max-synchronous-rerank",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/top1_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.5
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/sample_count",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/failure_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/missing_duration_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/missing_engine_duration_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/recall_at_k_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.7
+        },
+        {
+          "artifact_id": "warabi-max-trace",
+          "json_pointer": "/mrr",
+          "operator": "greater-than-or-equal",
+          "expected": 0.54225
+        },
+        {
+          "artifact_id": "warabi-max-combined-latency",
+          "json_pointer": "/sample_count",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "artifact_id": "warabi-max-combined-latency",
+          "json_pointer": "/combined_request_latency_p95_ns",
+          "operator": "less-than-or-equal",
+          "expected": 24964618
+        },
+        {
+          "artifact_id": "warabi-max-combined-latency",
+          "json_pointer": "/combined_request_latency_p99_ns",
+          "operator": "less-than-or-equal",
+          "expected": 100000000
+        }
+      ]
+    },
+    {
+      "id": "warabi-engine",
+      "unmeasured": false,
+      "checks": [
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/sample_count",
+          "operator": "equals",
+          "expected": 200
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/failure_count",
+          "operator": "equals",
+          "expected": 0
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/top1_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.5
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/recall_at_k_rate",
+          "operator": "greater-than-or-equal",
+          "expected": 0.7
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/mrr",
+          "operator": "greater-than-or-equal",
+          "expected": 0.54225
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/latency_p95_ns",
+          "operator": "less-than-or-equal",
+          "expected": 24964618
+        },
+        {
+          "artifact_id": "warabi-engine-max",
+          "json_pointer": "/latency_p99_ns",
+          "operator": "less-than-or-equal",
+          "expected": 100000000
+        }
+      ]
+    },
+    {
+      "id": "warabi-runtime-provenance",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "warabi-redistribution-authorization",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "latency-repeatability",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "prediction",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "memory-and-startup",
+      "unmeasured": true,
+      "checks": []
+    },
+    {
+      "id": "wayland-integration",
+      "unmeasured": true,
+      "checks": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+/target/
+/artifacts/
+/models/
+/sources/
+*.local.jsonl
+__pycache__/
+*.py[cod]

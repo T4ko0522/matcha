@@ -1,0 +1,13 @@
+{
+  "source": {
+    "repository": "https://github.com/azooKey/AJIMEE-Bench",
+    "revision": "401666cd56d1a570c2021798b64b6da4396bfd45",
+    "source_file": "JWTD_v2/v1/evaluation_items.json",
+    "source_sha256": "e9eb668fd6aa14b1e26436f429b5550108af0a1dfd443b8cea0bcb3ab3028fca",
+    "transform_version": 1,
+    "data_license": "CC-BY-SA-3.0",
+    "upstream_dataset": "Japanese Wikipedia Typo Dataset v2"
+  },
+  "normalized_sha256": "13bc325a4bf73423157bf1f4714797ea094c9be7a3c20490ddaf65ef3947dec6",
+  "provenance_sha256": "a86c1e5f412be28e4f8efe5a3dff4822b084bd9c0aa8041d30165ea07220c556"
+}

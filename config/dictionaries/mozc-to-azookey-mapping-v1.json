@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "split": {
+    "schema_version": 1,
+    "seed": "matcha-mozc-to-azookey-v1",
+    "bucket_count": 100,
+    "train_buckets": 70,
+    "dev_buckets": 15
+  },
+  "minimum_support_candidates": [1, 2, 5, 10, 20, 50, 100],
+  "confidence_candidates": [0.5, 0.75, 0.9, 0.95, 0.99, 1.0],
+  "dev_accuracy_floor": 0.99
+}

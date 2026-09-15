@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "split_schema_version": 1,
+  "seed": "matcha-selective-zenzai-v1",
+  "bucket_count": 100,
+  "dev_bucket_count": 50,
+  "reference_top1_rate": 0.5,
+  "reference_engine_p95_ns": 4964618,
+  "maximum_engine_p95_delta_ns": 20000000,
+  "maximum_engine_p95_ns": 50000000,
+  "maximum_engine_p99_ns": 100000000,
+  "rules": [
+    {
+      "feature": "reading-length",
+      "operator": "less-than-or-equal",
+      "threshold": 2
+    },
+    {
+      "feature": "reading-length",
+      "operator": "less-than-or-equal",
+      "threshold": 4
+    },
+    {
+      "feature": "reading-length",
+      "operator": "less-than-or-equal",
+      "threshold": 6
+    },
+    {
+      "feature": "reading-length",
+      "operator": "less-than-or-equal",
+      "threshold": 8
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 2
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 4
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 6
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 8
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 10
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 12
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 16
+    },
+    {
+      "feature": "reading-length",
+      "operator": "greater-than-or-equal",
+      "threshold": 20
+    },
+    {
+      "feature": "has-left-context",
+      "operator": "equal",
+      "threshold": false
+    },
+    {
+      "feature": "has-left-context",
+      "operator": "equal",
+      "threshold": true
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "less-than-or-equal",
+      "threshold": 1
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "less-than-or-equal",
+      "threshold": 2
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "greater-than-or-equal",
+      "threshold": 2
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "greater-than-or-equal",
+      "threshold": 3
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "greater-than-or-equal",
+      "threshold": 4
+    },
+    {
+      "feature": "candidate-count",
+      "operator": "greater-than-or-equal",
+      "threshold": 5
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "less-than-or-equal",
+      "threshold": 1000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "less-than-or-equal",
+      "threshold": 2000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "less-than-or-equal",
+      "threshold": 5000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "greater-than-or-equal",
+      "threshold": 1000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "greater-than-or-equal",
+      "threshold": 2000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "greater-than-or-equal",
+      "threshold": 5000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "greater-than-or-equal",
+      "threshold": 10000000
+    },
+    {
+      "feature": "classical-engine-duration-ns",
+      "operator": "greater-than-or-equal",
+      "threshold": 20000000
+    }
+  ],
+  "oracle_call_budgets": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0
+  ]
+}

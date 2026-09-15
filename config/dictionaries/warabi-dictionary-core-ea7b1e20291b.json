@@ -1,0 +1,38 @@
+{
+  "repository": "fa0311/warabi-dictionary-core",
+  "revision": "ea7b1e20291bf119a1e70bdd588fcf1e1d2ab880",
+  "dictionary": {
+    "filename": "dictionary.sqlite3",
+    "size_bytes": 496467968,
+    "sha256": "affd82179c324934801b1bcbf64b0c503f81b754762bc714f0bc51f3c5139cd4"
+  },
+  "license_summary": "CC-BY-4.0 compilation with source-specific third-party notices",
+  "required_notices": [
+    "LICENSE.txt",
+    "NOTICE.md",
+    "README.md",
+    "third-party-licenses/IPADIC-COPYING",
+    "third-party-licenses/MOZC-LICENSE.txt",
+    "third-party-licenses/SKK-NOTICES.txt",
+    "third-party-licenses/SKK-UPSTREAM.md",
+    "third-party-licenses/SUDACHI-LEGAL.txt",
+    "third-party-licenses/SUDACHI-LICENSE-2.0.txt"
+  ],
+  "notice_sha256": {
+    "LICENSE.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "NOTICE.md": "8d6f174a089ff71793e1fac9df44ec01bc91ed4bb671dcabc3fed86a3e4afbf4",
+    "README.md": "b8758e7638242d7f2d06f2b7fe95906d055fbd14a2c2abce7262370183681bce",
+    "third-party-licenses/IPADIC-COPYING": "fca02d9adb601d101eccdf3131119abfff2d9c825ef5c759d7a89ebbaa972099",
+    "third-party-licenses/MOZC-LICENSE.txt": "44cdd923b91ea9199293abecc2762c70c87dbf1e581c027a94c416368d1a648c",
+    "third-party-licenses/SKK-NOTICES.txt": "2723309636ab340b91bf5ae608073051dcbdd72399ecfe4b643ae8cbb826b427",
+    "third-party-licenses/SKK-UPSTREAM.md": "c99915c182092b31bc8c79396d845e0f10b063ec7a89b728f3138745bc1eac08",
+    "third-party-licenses/SUDACHI-LEGAL.txt": "725a8776b38e058b185e905594bc9a2437dbf3787df022fffeefedb9a84e4665",
+    "third-party-licenses/SUDACHI-LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "authorization": {
+    "basis": "user-attested direct permission from author",
+    "author": "fa0311",
+    "recorded_on": "2026-09-15",
+    "redistribution_terms_recorded": false
+  }
+}

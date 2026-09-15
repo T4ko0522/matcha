@@ -1,0 +1,18 @@
+schema_version = 1
+experiment_id = "B1"
+engine = "hazkey+zenzai"
+engine_revision = "23c78b1a35f828288061145c6dfc73dc53916667"
+converter_revision = "8b4befc273baafea5964ecf87d3bc36f2bbef68b"
+dictionary_revision = "e9796e052793c0d4ac304a27f9db4b7beb7cd43c"
+model_revision = "ddf6e44b2e05ab7ea9a3e31559c5e7948761365c"
+model_sha256 = "4de930c06bef8c263aa1aa40684af206db4ce1b96375b3b8ed0ea508e0b14f6c"
+backend = "CPU"
+integration = "hazkey-server-protobuf"
+dataset = "data/benchmarks/ajimee-jwtd-v2-v1/dataset.jsonl"
+mode = "classical"
+use_context = true
+use_learning = false
+use_zenzai = true
+candidate_limit = 5
+deadline_ms = 2000
+

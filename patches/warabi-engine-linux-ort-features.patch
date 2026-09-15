@@ -1,0 +1,11 @@
+--- a/crates/ime-reranker/Cargo.toml
++++ b/crates/ime-reranker/Cargo.toml
+@@ -13,7 +13,7 @@
+ # ONNX Runtime: official binaries on desktop; Android apps bundle
+ # libonnxruntime.so from the AAR and load it dynamically.
+ [target.'cfg(not(target_os = "android"))'.dependencies]
+-ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "download-binaries", "tls-native", "directml"], optional = true }
++ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "download-binaries", "tls-native"], optional = true }
+ 
+ [target.'cfg(target_os = "android")'.dependencies]
+ ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "load-dynamic", "nnapi", "xnnpack", "qnn"], optional = true }

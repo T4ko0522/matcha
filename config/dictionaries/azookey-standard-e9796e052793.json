@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/azooKey/azooKey_dictionary_storage",
+  "revision": "e9796e052793c0d4ac304a27f9db4b7beb7cd43c",
+  "archive_sha256": "cfcbece98f70e6117be7b25d64ab244411d153e27c58b1793219901fc8ba4fba",
+  "dictionary_tree_sha256": "c15f5a2562fc773214524b5f3343d914eeee671a27276f611579ca8a7a04a213",
+  "dictionary_file_count": 3398,
+  "license_summary": "Apache-2.0 for the storage repository; upstream data notices require separate review",
+  "files": {
+    "LICENSE": "ab6edbdffd2a465a9641f953d7e7a0968a5df6bafcad6792f3f8457cdbe2f395",
+    "README.md": "86ff9c44315d6246bb7c82ff16bec1eb88ef68064c3b4340f2a6b8e7aa43a405",
+    "Dictionary/louds/charID.chid": "ddd5d71e64104859d1f2d8b2ed292810e3bcaf9679ac7be6525812e2486e6aef",
+    "Dictionary/mm.binary": "81e7a87c3fe5fb11b0fde50f15be22fac7279a0df8f80e6e532f384f4f361f21"
+  },
+  "required_notices": ["LICENSE", "README.md"]
+}

@@ -1,0 +1,37 @@
+{
+  "repository": "fa0311/warabi-reranker-v2-max",
+  "revision": "82a874c536e75f5ecbaa3fff86bedcb5436c6c12",
+  "tier": "max",
+  "parameter_count": 55899649,
+  "required_files": {
+    "model.onnx": {
+      "size_bytes": 223715693,
+      "sha256": "2dc06c5a73e1342734564ec1d519ef530a375f7a19f4082584480be8f47bc1f7"
+    },
+    "vocab.txt": {
+      "size_bytes": 65916,
+      "sha256": "fc1ffac5cd921de3fd281452bf660d1c84ef29e6cd9d851afabf86eebd216379"
+    },
+    "ime_reranker.json": {
+      "size_bytes": 1024,
+      "sha256": "f484d976194dda8d8880452ee28ff32e2578d7ef30272cc0b67175729a65a1b7"
+    },
+    "parity_cases.json": {
+      "size_bytes": 2344,
+      "sha256": "11f1395aa56fad1352bd000e6043bd951fd16fbc5f544f4c9c850db9eeaeb55d"
+    }
+  },
+  "runtime_contract": {
+    "max_length": 224,
+    "max_context_chars": 160,
+    "model_candidate_count": 32,
+    "dictionary_cost_weight": 0.05
+  },
+  "license": null,
+  "authorization": {
+    "basis": "user-attested direct permission from author",
+    "author": "fa0311",
+    "recorded_on": "2026-09-15",
+    "redistribution_terms_recorded": false
+  }
+}

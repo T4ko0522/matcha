@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/google/mozc",
+  "tag": "2.30.5544.102",
+  "revision": "225996e67fa694a005a108a425a4186f618784a8",
+  "archive_sha256": "0676a273900acc358c22fc05a40617d2254da500e6a4dcae8941230a18d52e5d",
+  "license_summary": "BSD-3-Clause code plus dictionary source notices",
+  "files": {
+    "LICENSE": "44cdd923b91ea9199293abecc2762c70c87dbf1e581c027a94c416368d1a648c",
+    "README.txt": "6b1de66bc6fa30e0b45dc45b8c8f6c57bd78aff923c261a3efffac8eb86f7bac",
+    "id.def": "93969838baa0b8eee49ba17046ec24467cf51f864abf7283f75a024eac8fea47",
+    "dictionary00.txt": "c01f0e3454114b9e60e3d8ccaf33e05e6aeae23853f340caf590c1a7799a7aee",
+    "dictionary01.txt": "6ec76c54fe16e579fa11d739c7c3622c4875205a4c3567d922644f12d8c477d9",
+    "dictionary02.txt": "6fc49f32dd0647771ca49a1d15a26b4bce5fb03bea9b26d9237ef742b69480ee",
+    "dictionary03.txt": "41d8313d006f18dc5315eaedfb03e2ba6eda788f1c235312883b59ece29f9d54",
+    "dictionary04.txt": "c6dee39083d34bb841167d1233ae8e6621e097bedd1a02b949c059f3030e6a50",
+    "dictionary05.txt": "562c27668bf099466b3aaad57ae0be287bb514771437b6d47f38c4ab35ad2dff",
+    "dictionary06.txt": "381cc525011e64b8fc928df67a0f316013d70f95d4feb6e443d9a42e1c6622a9",
+    "dictionary07.txt": "d0242cc68ba3dfe420e785ac3fbd4ee0b50c09977cdb48d4510534ccab99adc7",
+    "dictionary08.txt": "0e440ab029f1cd6163bc8a3bbd5d047332c52d2d81a8a86f9411fa463ab4bebc",
+    "dictionary09.txt": "a6be55bd9316c95eb80ecd3cf751f0a9cb5fcac14775cdbe0ea8fe6cb1fe43e1"
+  },
+  "required_notices": ["LICENSE", "README.txt"]
+}

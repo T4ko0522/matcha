@@ -1,0 +1,15 @@
+schema_version = 1
+experiment_id = "M0"
+engine = "google-mozc"
+engine_version = "2.30.5544.102"
+source_revision = "225996e67fa694a005a108a425a4186f618784a8"
+integration = "mozc_emacs_helper"
+dataset = "data/benchmarks/ajimee-jwtd-v2-v1/dataset.jsonl"
+mode = "classical"
+use_context = false
+candidate_limit = 1
+deadline_ms = 1000
+
+# mozc_emacs_helper exposes the converted preedit (Top-1) and its segment
+# boundaries. It does not expose a native full-text N-best list, so Top-3/5 are
+# intentionally unavailable for M0 through this adapter.
